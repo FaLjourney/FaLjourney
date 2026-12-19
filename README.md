@@ -108,13 +108,7 @@ A plugin that takes a website from a short brief to a preview that can be checke
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FaLjourney&theme=algolia" width="31%" alt="Most committed language" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=FaLjourney&theme=algolia" width="31%" alt="Productive time" />
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FaLjourney&theme=react-dark&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=FaLjourney&column=8&margin-w=20&margin-h=20&no-frame=true&theme=algolia" alt="GitHub trophies" />
-</p>
-
+  
 </details>
 
 <p align="center">
