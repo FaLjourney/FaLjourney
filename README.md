@@ -10,22 +10,22 @@
   <img src="https://img.shields.io/github/followers/FaLjourney?style=for-the-badge&color=181717&logo=github" alt="GitHub followers" />
 </p>
 
-## Hello there
+## About me
 
 > [!NOTE]
-> I build a family of small design tools from Bandung, Indonesia. Each one does one job, runs in the browser, and needs no account.
+> I'm building a family of small design tools from Bandung, Indonesia. Each tool does one job and runs in your browser, so there's no account to make.
 
 > [!IMPORTANT]
-> A question I keep coming back to: how much can run in the browser before a server is needed at all?
+> The question behind all of them: how much can run in the browser before a server is needed at all?
 
 > [!TIP]
-> Falette, the first product, is live. Nine more tools are in development, smallest first.
+> Falette is live. The other nine are coming one at a time, smallest first.
 
 ---
 
 ## The product family
 
-One hub, one subdomain per tool, the same shell underneath. Falette is live; the rest follow in build order, smallest first.
+They'll share one hub and a common shell, with a subdomain for each tool. Falette is live; the rest are listed in the order I plan to build them.
 
 | Product | What it does | Status |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ One hub, one subdomain per tool, the same shell underneath. Falette is live; the
 
 ### [Falette](https://falette.vercel.app/)
 
-The first product in the family. A free algorithmic wallpaper generator that runs entirely in the browser. It has 200 patterns and 36 palettes. Download a PNG or SVG sized exactly for your device. Nothing is uploaded and there is no account.
+Falette was the first one I finished. It's a free wallpaper generator with 200 algorithmic patterns and 36 palettes, and it runs entirely in your browser. Pick a pattern, shuffle the seed, then download a PNG or SVG at your device's exact size. Nothing gets uploaded.
 
 <p align="center">
   <a href="https://falette.vercel.app/">
@@ -72,7 +72,7 @@ The first product in the family. A free algorithmic wallpaper generator that run
 
 ### [web-creator](https://github.com/FaLjourney/web-creator)
 
-A plugin that takes a website from a short brief to a preview that can be checked in a real browser. It is still a work in progress, and I am testing it against real builds before calling it done.
+A plugin that takes a website from a short brief to a preview you can check in a real browser. I'm still testing it against real builds, so I'm not calling it done yet.
 
 ---
 
