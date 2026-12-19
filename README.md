@@ -6,7 +6,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=FaLjourney&style=for-the-badge&color=FF6B6B" alt="Profile views" />
-  <a href="https://falette.vercel.app/"><img src="https://img.shields.io/badge/Valchora-Live-FF6B6B?style=for-the-badge" alt="Valchora live" /></a>
+  <a href="https://valchora.vercel.app/"><img src="https://img.shields.io/badge/Valchora-Live-FF6B6B?style=for-the-badge" alt="Valchora live" /></a>
   <img src="https://img.shields.io/github/followers/FaLjourney?style=for-the-badge&color=181717&logo=github" alt="GitHub followers" />
 </p>
 
@@ -29,7 +29,7 @@ They'll share one hub and a common shell, with a subdomain for each tool. Valcho
 
 | Product | What it does | Status |
 | --- | --- | --- |
-| [Valchora](https://falette.vercel.app/) | Algorithmic wallpaper generator, 200 patterns and 36 palettes | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
+| [Valchora](https://valchora.vercel.app/) | Algorithmic wallpaper generator, 200 patterns and 36 palettes | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
 | Diffusora | Shadow generator with elevation levels | ![Next up](https://img.shields.io/badge/Next_up-6E9F18?style=flat-square) |
 | Quadpix | QR code generator with scan testing | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
 | Gradfold | Gradient generator | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
@@ -40,12 +40,12 @@ They'll share one hub and a common shell, with a subdomain for each tool. Valcho
 | Iconietta | Icon and favicon generator | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
 | Praximorph | Design system generator for AI building websites, apps, and games | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
 
-### [Valchora](https://falette.vercel.app/)
+### [Valchora](https://valchora.vercel.app/)
 
 Valchora was the first one I finished. It's a free wallpaper generator with 200 algorithmic patterns and 36 palettes, and it runs entirely in your browser. Pick a pattern, shuffle the seed, then download a PNG or SVG at your device's exact size. Nothing gets uploaded.
 
 <p align="center">
-  <a href="https://falette.vercel.app/">
+  <a href="https://valchora.vercel.app/">
     <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/static/brand/banner.svg" width="100%" alt="Valchora — Minimalist wallpapers, born from algorithms" />
   </a>
 </p>
