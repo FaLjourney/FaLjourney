@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**FaLjourney/FaLjourney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Naufal Maulana Fiqri
+I build small tools for the web from Bandung, Indonesia. A question I keep coming back to: how much can run in the browser before a server is needed at all?
+I mostly work with TypeScript and SvelteKit.
+Projects
+Falette
+[!Falette banner](https://falette.vercel.app/)
+A free algorithmic wallpaper generator that runs entirely in the browser. It has 200 patterns and 36 palettes. Pick a pattern, shuffle the seed, and download a PNG or SVG sized exactly for your device. Nothing is uploaded and there is no account.
+Source: FaLjourney/falette
+web-creator
+A plugin that takes a website from a short brief to a preview that can be checked in a real browser. It is still a work in progress, and I am testing it against real builds before calling it done.
