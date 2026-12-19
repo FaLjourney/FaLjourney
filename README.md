@@ -1,12 +1,12 @@
 <h1 align="center">Naufal Maulana Fiqri</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=FF6B6B&center=true&vCenter=true&width=680&lines=I+build+small+design+tools+for+the+web;Falette+is+the+first+one;Nine+more+are+on+the+way;Everything+runs+in+the+browser" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=FF6B6B&center=true&vCenter=true&width=680&lines=I+build+small+design+tools+for+the+web;Valchora+is+the+first+one;Nine+more+are+on+the+way;Everything+runs+in+the+browser" alt="Typing introduction" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=FaLjourney&style=for-the-badge&color=FF6B6B" alt="Profile views" />
-  <a href="https://falette.vercel.app/"><img src="https://img.shields.io/badge/Falette-Live-FF6B6B?style=for-the-badge" alt="Falette live" /></a>
+  <a href="https://falette.vercel.app/"><img src="https://img.shields.io/badge/Valchora-Live-FF6B6B?style=for-the-badge" alt="Valchora live" /></a>
   <img src="https://img.shields.io/github/followers/FaLjourney?style=for-the-badge&color=181717&logo=github" alt="GitHub followers" />
 </p>
 
@@ -19,17 +19,17 @@
 > The question behind all of them: how much can run in the browser before a server is needed at all?
 
 > [!TIP]
-> Falette is live. The other nine are coming one at a time, smallest first.
+> Valchora is live. The other nine are coming one at a time, smallest first.
 
 ---
 
 ## The product family
 
-They'll share one hub and a common shell, with a subdomain for each tool. Falette is live; the rest are listed in the order I plan to build them.
+They'll share one hub and a common shell, with a subdomain for each tool. Valchora is live; the rest are listed in the order I plan to build them.
 
 | Product | What it does | Status |
 | --- | --- | --- |
-| [Falette](https://falette.vercel.app/) | Algorithmic wallpaper generator, 200 patterns and 36 palettes | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
+| [Valchora](https://falette.vercel.app/) | Algorithmic wallpaper generator, 200 patterns and 36 palettes | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
 | Diffusora | Shadow generator with elevation levels | ![Next up](https://img.shields.io/badge/Next_up-6E9F18?style=flat-square) |
 | Quadpix | QR code generator with scan testing | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
 | Gradfold | Gradient generator | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
@@ -40,30 +40,30 @@ They'll share one hub and a common shell, with a subdomain for each tool. Falett
 | Iconietta | Icon and favicon generator | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
 | Praximorph | Design system generator for AI building websites, apps, and games | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
 
-### [Falette](https://falette.vercel.app/)
+### [Valchora](https://falette.vercel.app/)
 
-Falette was the first one I finished. It's a free wallpaper generator with 200 algorithmic patterns and 36 palettes, and it runs entirely in your browser. Pick a pattern, shuffle the seed, then download a PNG or SVG at your device's exact size. Nothing gets uploaded.
+Valchora was the first one I finished. It's a free wallpaper generator with 200 algorithmic patterns and 36 palettes, and it runs entirely in your browser. Pick a pattern, shuffle the seed, then download a PNG or SVG at your device's exact size. Nothing gets uploaded.
 
 <p align="center">
   <a href="https://falette.vercel.app/">
-    <img src="https://raw.githubusercontent.com/FaLjourney/falette/main/static/brand/banner.svg" width="100%" alt="Falette — Minimalist wallpapers, born from algorithms" />
+    <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/static/brand/banner.svg" width="100%" alt="Valchora — Minimalist wallpapers, born from algorithms" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/FaLjourney/falette/main/docs/assets/example-pixel-sort-mangga.svg" width="31%" alt="Pixel Sort wallpaper in the Mango palette" />
-  <img src="https://raw.githubusercontent.com/FaLjourney/falette/main/docs/assets/example-carina-nebula-aurora.svg" width="31%" alt="Carina Nebula wallpaper in the Aurora palette" />
-  <img src="https://raw.githubusercontent.com/FaLjourney/falette/main/docs/assets/example-dithering-bara.svg" width="31%" alt="Dithering wallpaper in the Ember palette" />
+  <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/docs/assets/example-pixel-sort-mangga.svg" width="31%" alt="Pixel Sort wallpaper in the Mango palette" />
+  <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/docs/assets/example-carina-nebula-aurora.svg" width="31%" alt="Carina Nebula wallpaper in the Aurora palette" />
+  <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/docs/assets/example-dithering-bara.svg" width="31%" alt="Dithering wallpaper in the Ember palette" />
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/FaLjourney/falette/main/docs/assets/example-skyline-keramik.svg" width="31%" alt="Skyline wallpaper in the Ceramic palette" />
-  <img src="https://raw.githubusercontent.com/FaLjourney/falette/main/docs/assets/example-carina-nebula-galaksi.svg" width="31%" alt="Carina Nebula wallpaper in the Galaxy palette" />
-  <img src="https://raw.githubusercontent.com/FaLjourney/falette/main/docs/assets/example-pixel-sort-galaksi.svg" width="31%" alt="Pixel Sort wallpaper in the Galaxy palette" />
+  <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/docs/assets/example-skyline-keramik.svg" width="31%" alt="Skyline wallpaper in the Ceramic palette" />
+  <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/docs/assets/example-carina-nebula-galaksi.svg" width="31%" alt="Carina Nebula wallpaper in the Galaxy palette" />
+  <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/docs/assets/example-pixel-sort-galaksi.svg" width="31%" alt="Pixel Sort wallpaper in the Galaxy palette" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/FaLjourney/falette">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaLjourney&repo=falette&theme=algolia" alt="Falette repository card" />
+  <a href="https://github.com/FaLjourney/valchora">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaLjourney&repo=valchora&theme=algolia" alt="Valchora repository card" />
   </a>
   <a href="https://github.com/FaLjourney/web-creator">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaLjourney&repo=web-creator&theme=algolia" alt="web-creator repository card" />
