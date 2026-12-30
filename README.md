@@ -61,14 +61,7 @@ Valchora was the first one I finished. It's a free wallpaper generator with 200 
   <img src="https://raw.githubusercontent.com/FaLjourney/valchora/main/docs/assets/example-pixel-sort-galaksi.svg" width="31%" alt="Pixel Sort wallpaper in the Galaxy palette" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/FaLjourney/valchora">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaLjourney&repo=valchora&theme=algolia" alt="Valchora repository card" />
-  </a>
-  <a href="https://github.com/FaLjourney/ai-web-creator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaLjourney&repo=ai-web-creator&theme=algolia" alt="ai-web-creator repository card" />
-  </a>
-</p>
+
 
 ### [ai-web-creator](https://github.com/FaLjourney/ai-web-creator)
 
@@ -87,10 +80,7 @@ A plugin for building websites with an AI agent: one skill, guard scripts, and a
 
 ## Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FaLjourney&show_icons=true&theme=algolia" alt="FaLjourney GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FaLjourney&layout=compact&theme=algolia" alt="Most used languages" />
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=FaLjourney&theme=algolia" alt="GitHub streak" />
