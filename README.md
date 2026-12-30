@@ -1,7 +1,7 @@
 <h1 align="center">Naufal Maulana Fiqri</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=FF6B6B&center=true&vCenter=true&width=680&lines=I+build+small+design+tools+for+the+web;Valchora+is+the+first+one;Nine+more+are+on+the+way;Everything+runs+in+the+browser" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=FF6B6B&center=true&vCenter=true&width=680&lines=I+build+small+design+tools+for+the+web;Six+tools+are+live;Four+more+are+on+the+way;Everything+runs+in+the+browser" alt="Typing introduction" />
 </p>
 
 <p align="center">
@@ -19,23 +19,23 @@
 > The question behind all of them: how much can run in the browser before a server is needed at all?
 
 > [!TIP]
-> Valchora is live. The other nine are coming one at a time, smallest first.
+> Six of the ten tools are live. The other four follow one at a time, smallest first.
 
 ---
 
 ## The product family
 
-They'll share one hub and a common shell, with a subdomain for each tool. Valchora is live; the rest are listed in the order I plan to build them.
+They share one hub and a common shell, with a subdomain for each tool. Six are live; the rest are listed in build order.
 
 | Product | What it does | Status |
 | --- | --- | --- |
 | [Valchora](https://valchora.vercel.app/) | Algorithmic wallpaper generator, 200 patterns and 36 palettes | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
-| Diffusora | Shadow generator with elevation levels | ![Next up](https://img.shields.io/badge/Next_up-6E9F18?style=flat-square) |
-| Quadpix | QR code generator with scan testing | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
-| Gradfold | Gradient generator | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
-| Lygopix | Image compressor, processed locally | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
-| Paletheia | Color palette generator | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
-| Pattix | Seamless pattern generator | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
+| [Diffusora](https://diffusora.vercel.app/) | Box-shadow generator with elevation levels | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
+| [Quadpix](https://quadpix.vercel.app/) | QR code generator with scan testing | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
+| [Gradfold](https://gradfold.vercel.app/) | Gradient generator in OKLCH | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
+| [Lygopix](https://lygopix.vercel.app/) | Image compressor, processed locally | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
+| [Paletheia](https://paletheia.vercel.app/) | Color palette generator with harmony rules | ![Live](https://img.shields.io/badge/Live-FF6B6B?style=flat-square) |
+| Pattix | Seamless pattern generator | ![Next up](https://img.shields.io/badge/Next_up-6E9F18?style=flat-square) |
 | Glyphvox | Font pairing | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
 | Iconietta | Icon and favicon generator | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
 | Praximorph | Design system generator for AI building websites, apps, and games | ![PRD approved](https://img.shields.io/badge/PRD_approved-3178C6?style=flat-square) |
@@ -65,14 +65,14 @@ Valchora was the first one I finished. It's a free wallpaper generator with 200 
   <a href="https://github.com/FaLjourney/valchora">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaLjourney&repo=valchora&theme=algolia" alt="Valchora repository card" />
   </a>
-  <a href="https://github.com/FaLjourney/web-creator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaLjourney&repo=web-creator&theme=algolia" alt="web-creator repository card" />
+  <a href="https://github.com/FaLjourney/ai-web-creator">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=FaLjourney&repo=ai-web-creator&theme=algolia" alt="ai-web-creator repository card" />
   </a>
 </p>
 
-### [web-creator](https://github.com/FaLjourney/web-creator)
+### [ai-web-creator](https://github.com/FaLjourney/ai-web-creator)
 
-A plugin that takes a website from a short brief to a preview you can check in a real browser. I'm still testing it against real builds, so I'm not calling it done yet.
+A plugin for building websites with an AI agent: one skill, guard scripts, and a neutral SvelteKit starter. It goes from a short brief to material, design, an independent audit, and a visual check in a real browser before anything deploys.
 
 ---
 
@@ -126,5 +126,5 @@ A plugin that takes a website from a short brief to a preview you can check in a
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&width=560&lines=Thanks+for+visiting;First+tool+live%2C+nine+more+coming" alt="Thanks for visiting" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=FF6B6B&center=true&vCenter=true&width=560&lines=Thanks+for+visiting;Six+tools+live%2C+four+more+coming" alt="Thanks for visiting" />
 </p>
